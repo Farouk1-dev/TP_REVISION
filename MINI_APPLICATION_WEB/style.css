@@ -1,0 +1,24 @@
+ body {
+    margin: 0;
+    background: #f4f6f9;
+
+  }
+ 
+ input, select {
+    width: 70%;
+    padding: 12px;
+    margin-top: 5px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+    outline: none;
+  }
+
+  input:focus, select:focus {
+    border-color: #2d6cdf;
+    box-shadow: 0 0 5px rgba(45,108,223,0.3);
+  }
+
+form{
+  text-align: center;
+}
